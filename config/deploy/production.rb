@@ -59,3 +59,5 @@
 #     auth_methods: %w(publickey password)
 #     # password: "please use keys"
 #   }
+
+server '15.206.163.116', user: 'deploy', roles: %w{web app db}
